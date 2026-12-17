@@ -1,5 +1,5 @@
 process CHECK_BUILD_APPTAINER {
-    label 'process_low'
+    label 'process_medium'
 
     input:
         val docker_image_location
